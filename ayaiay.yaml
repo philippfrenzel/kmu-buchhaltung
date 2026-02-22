@@ -1,0 +1,53 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: kmu-buchhaltung
+  version: 1.0.0
+  display_name: KMU-Buchhaltung — Buchfuehrungs-Assistent
+  description: >-
+    KMU-Buchhaltungs-Skill fuer Schweizer Kleinunternehmen. 5-Phasen-Dialog:
+    Unternehmens-Situationsaufnahme, Kontenrahmen & Buchungslogik,
+    Jahresabschluss-Analyse mit Kennzahlen, MWST & Steuer-Compliance,
+    Bericht & Export. Schweizer Kontext (OR, Kontenrahmen KMU, MWST, CHF).
+  repository: https://github.com/philippfrenzel/kmu-buchhaltung
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+    - buchhaltung
+    - kmu
+    - accounting
+    - swiss-sme
+    - kontenrahmen
+    - mwst
+    - bilanz
+    - erfolgsrechnung
+    - jahresabschluss
+    - kennzahlen
+
+spec:
+  skills:
+    - name: kmu-buchhaltung
+      display_name: KMU-Buchhaltung — Buchfuehrungs-Assistent
+      description: >-
+        5-Phasen-Dialog: Unternehmens-Situationsaufnahme, Kontenrahmen-Zuordnung,
+        Jahresabschluss-Analyse, MWST-Compliance, Bericht und JSON-Export.
+      path: ./skills/SKILL.md
+      tags:
+        - buchhaltung
+        - kmu
+        - mwst
+        - jahresabschluss
+
+  instructions:
+    - name: swiss-kmu-accounting-reference
+      display_name: Schweizer KMU-Buchhaltung Referenzdaten
+      description: >-
+        Kontenrahmen KMU, MWST-Saetze, Saldosteuersaetze, OR-Pflichten,
+        Kennzahlen-Formeln, Abschreibungssaetze, Fristen-Kalender,
+        typische Buchungssaetze.
+      path: ./references/swiss-kmu-accounting-reference.md
+      tags:
+        - referenz
+        - schweiz
+        - buchhaltung
